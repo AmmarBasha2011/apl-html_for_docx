@@ -1,20 +1,20 @@
 {
-  "name": "html_for_docx",
-  "package": "html-for-docx",
-  "version": "1.0.0",
-  "title": "مكتبة html_for_docx — مكتبة html4docx للغة APL للغة APL",
-  "description": "مكتبة html4docx للغة APL. كلمات عربية للغة APL تلف حزمة html4docx.",
-  "entry": "html_for_docx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "html-for-docx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "html_for_docx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-html_for_docx"
+ "name": "html_for_docx",
+ "package": "html-for-docx",
+ "version": "1.0.0",
+ "title": "مكتبة html_for_docx للغة APL",
+ "description": "مكتبة html4docx للغة APL. كلمات عربية للغة APL تلف حزمة html4docx.",
+ "entry": "html_for_docx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "html-for-docx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "html_for_docx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-html_for_docx"
 }
